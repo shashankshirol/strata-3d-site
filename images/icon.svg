@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- STRATA 3D app icon: the title-lockup monolith emblem exactly as drawn in
+       StrataTitleLockup (src/components/PolycubeGlyph.tsx), enlarged on the flat
+       basalt backdrop so the saturated faces pop. Square and opaque; iOS applies
+       the corner mask. Render: see README "App icon". -->
+  <rect width="1024" height="1024" fill="#0b0f17"/>
+
+  <!-- Emblem box is x 4..64, y 4..90 (center 34,47); scale 8.6 → ~740px tall, centered -->
+  <g transform="translate(219.6 107.8) scale(8.6)">
+    <polygon points="34,4 64,20 34,36 4,20" fill="#eab308"/>
+    <polygon points="4,20 34,36 34,60 4,44" fill="#d97706"/>
+    <polygon points="64,20 34,36 34,60 64,44" fill="#92400e"/>
+
+    <polygon points="34,44 64,60 34,76 4,60" fill="#14b8a6" fill-opacity="0.92"/>
+    <polygon points="4,60 34,76 34,90 4,74" fill="#0f766e"/>
+    <polygon points="64,60 34,76 34,90 64,74" fill="#134e4a"/>
+  </g>
+</svg>
